@@ -1,6 +1,6 @@
 Isten hozott a Scribus-hu projekt wikijében!
 
-A Scribus-hu projekt célja a Scribus magyar honosítása.
+A Scribus-hu projekt célja a [Scribus](http://scribus.net/) magyar honosítása.
 
 1. Az első siker a Scribus 1.4 teljes magyar kiadása volt: 2012. január 1-jén jelent meg, felhasználói felülete teljesen magyar és szép magyarsággal bír. További 5 javító kiadást élt meg, ahol a fordítás is apró léptékben fejlődött. Karbantartása nem elődleges feladat. 
 2. A következő cél az 1.5-ös ág fordítása és felkészítése a kiadásra (itt jó sok munka van).
